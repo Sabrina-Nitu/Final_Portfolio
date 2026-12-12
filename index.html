@@ -1,0 +1,1400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b10">
+    <meta name="description" content="Sabrina Afroz Nitu — AI Engineering, Computer Vision and Deep Learning Research Portfolio.">
+
+    <title>Sabrina Afroz Nitu | AI & Research</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ANIMATED BACKGROUND -->
+
+    <div class="ambient-background" aria-hidden="true">
+        <div class="ambient-glow glow-one"></div>
+        <div class="ambient-glow glow-two"></div>
+        <div class="grid-background"></div>
+        <canvas id="backgroundCanvas"></canvas>
+    </div>
+
+    <div id="cursorDot"></div>
+    <div id="cursorRing"></div>
+    <div id="scrollProgress"></div>
+
+    <!-- NAVIGATION -->
+
+    <header id="header">
+        <nav class="container navbar">
+
+            <a href="#home" class="logo">
+                Sabrina Afroz Nitu<span>.</span>
+            </a>
+
+            <button id="menuToggle"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="navLinks"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#design">Design</a>
+            </div>
+
+            <a href="#contact" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="container hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to research opportunities
+                </div>
+
+                <p class="eyebrow hero-eyebrow">
+                    AI ENGINEERING / COMPUTER VISION
+                </p>
+
+                <h1>
+                    Intelligence<br>
+                    meets<br>
+                    <em>curiosity.</em>
+                </h1>
+
+                <h2>I'm Sabrina Afroz Nitu.</h2>
+
+                <div class="typing-line">
+                    Exploring
+                    <span id="typingText">Computer Vision</span>
+                    <span class="typing-cursor">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Computer Science and Engineering graduate
+                    passionate about artificial intelligence,
+                    deep learning and research-driven solutions
+                    for real-world challenges.
+                </p>
+
+                <div class="actions">
+
+                    <a href="#research" class="btn primary">
+                        Explore Research <span>↗</span>
+                    </a>
+
+                    <a href="./Sabrina_Afroz_Nitu_Research_CV%20(1).pdf"
+                       target="_blank"
+                       rel="noopener"
+                       class="btn secondary">
+                        View CV <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/Sabrina-Nitu"
+                       target="_blank" rel="noopener">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sabrina-afroz-nitu-9a3705335/"
+                       target="_blank" rel="noopener">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="mailto:sabrinac223241@gmail.com">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- PROFILE -->
+
+            <div class="hero-visual">
+
+                <div class="visual-top">
+                    <span>FIG. 01 — HUMAN / MACHINE</span>
+                    <span class="gold">✦</span>
+                </div>
+
+                <div class="portrait-stage">
+
+                    <canvas id="neuralCanvas"></canvas>
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="portrait">
+
+                        <span class="initials">SN</span>
+
+                        <img src="./Nitu.jpg"
+                             id="profileImage"
+                             alt="Sabrina Afroz Nitu">
+
+                    </div>
+
+                    <div class="floating-tag tag-one">
+                        <i></i> Computer Vision
+                    </div>
+
+                    <div class="floating-tag tag-two">
+                        <i></i> Deep Learning
+                    </div>
+
+                    <div class="floating-tag tag-three">
+                        <i></i> Research
+                    </div>
+
+                </div>
+
+                <div class="visual-bottom">
+                    <span>HUMAN CURIOSITY</span>
+                    <span>×</span>
+                    <span>MACHINE INTELLIGENCE</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RESEARCH STATISTICS -->
+
+        <div class="container stats reveal">
+
+            <div class="stat">
+                <strong data-count="96.55"
+                        data-decimals="2"
+                        data-suffix="%">
+                    96.55%
+                </strong>
+                <span>ResNet50 test accuracy</span>
+            </div>
+
+            <div class="stat">
+                <strong data-count="8682">8,682</strong>
+                <span>Curated research images</span>
+            </div>
+
+            <div class="stat">
+                <strong>2026</strong>
+                <span>CSE graduate</span>
+            </div>
+
+            <div class="stat">
+                <strong>IEEE</strong>
+                <span>Leadership experience</span>
+            </div>
+
+        </div>
+
+        <!-- ABOUT -->
+
+        <section class="section container" id="about">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">01 / ABOUT ME</span>
+                <h2>Driven by <em>curiosity.</em></h2>
+            </div>
+
+            <div class="two-column">
+
+                <div class="about-text reveal">
+
+                    <p class="lead">
+                        I am a Computer Science and Engineering
+                        graduate with a strong interest in artificial
+                        intelligence and intelligent visual systems.
+                    </p>
+
+                    <p>
+                        My academic research focuses on computer
+                        vision, deep learning, image-based disease
+                        screening and weakly supervised segmentation.
+                    </p>
+
+                    <p>
+                        I am particularly interested in developing
+                        practical AI solutions for challenges involving
+                        limited annotated data, model interpretability
+                        and efficient image analysis.
+                    </p>
+
+                    <div class="tags">
+                        <span>Artificial Intelligence</span>
+                        <span>Computer Vision</span>
+                        <span>Deep Learning</span>
+                        <span>Explainable AI</span>
+                    </div>
+
+                </div>
+
+                <article class="panel education reveal">
+
+                    <span class="eyebrow">ACADEMIC BACKGROUND</span>
+
+                    <div class="education-icon">✳</div>
+
+                    <h3>B.Sc. in Computer Science & Engineering</h3>
+
+                    <p>
+                        International Islamic University Chittagong
+                        (IIUC)
+                    </p>
+
+                    <div class="education-details">
+
+                        <div>
+                            <small>Graduation</small>
+                            <strong>2026</strong>
+                        </div>
+
+                        <div>
+                            <small>CGPA</small>
+                            <strong>3.10 / 4.00</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="small-text">Chattogram, Bangladesh</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- RESEARCH -->
+
+        <section class="section container" id="research">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">02 / FEATURED RESEARCH</span>
+
+                <h2>From data to <em>discovery.</em></h2>
+
+                <p>
+                    Exploring the intersection of deep learning,
+                    computer vision and image-based disease analysis.
+                </p>
+
+            </div>
+
+            <article class="panel research-card reveal">
+
+                <div class="research-top">
+
+                    <div class="research-description">
+
+                        <span class="eyebrow">
+                            UNDERGRADUATE THESIS / 2026
+                        </span>
+
+                        <h3 class="thesis-title">
+                            Automated Animal Disease Detection
+                            Using Deep Learning and Image Processing
+                        </h3>
+
+                        <p>
+                            A team research project investigating
+                            automated disease classification and
+                            weakly supervised disease localization
+                            in cattle and poultry images.
+                        </p>
+
+                        <p>
+                            The study utilized 8,682 curated images
+                            across seven classes, with classification
+                            evaluated on 1,303 held-out images.
+                        </p>
+
+                        <div class="supervisor">
+
+                            <small>RESEARCH SUPERVISOR</small>
+
+                            <strong>Mohammad Mahadi Hassan</strong>
+
+                            <p>
+                                Associate Professor,
+                                Department of CSE, IIUC
+                            </p>
+
+                        </div>
+
+                        <div class="tags">
+                            <span>ResNet50</span>
+                            <span>MobileNetV3Large</span>
+                            <span>Grad-CAM</span>
+                            <span>U-Net</span>
+                        </div>
+
+                    </div>
+
+                    <!-- RESEARCH PIPELINE -->
+
+                    <div class="pipeline">
+
+                        <span class="eyebrow">RESEARCH WORKFLOW</span>
+
+                        <div class="pipeline-node">
+                            <small>01</small>
+                            <div>
+                                <strong>Image Dataset</strong>
+                                <p>8,682 curated images</p>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-line"></div>
+
+                        <div class="pipeline-node">
+                            <small>02</small>
+                            <div>
+                                <strong>CNN Classification</strong>
+                                <p>Transfer learning</p>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-line"></div>
+
+                        <div class="pipeline-node">
+                            <small>03</small>
+                            <div>
+                                <strong>Grad-CAM</strong>
+                                <p>Weak pseudo-label generation</p>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-line"></div>
+
+                        <div class="pipeline-node">
+                            <small>04</small>
+                            <div>
+                                <strong>ResNet50-U-Net</strong>
+                                <p>Disease localization</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RESEARCH RESULTS -->
+
+                <div class="research-results">
+
+                    <div class="classification">
+
+                        <span class="eyebrow">
+                            CLASSIFICATION PERFORMANCE
+                        </span>
+
+                        <div class="metric">
+                            <div class="metric-label">
+                                <span>ResNet50 Accuracy</span>
+                                <strong>96.55%</strong>
+                            </div>
+                            <div class="metric-track">
+                                <i data-width="96.55"></i>
+                            </div>
+                        </div>
+
+                        <div class="metric">
+                            <div class="metric-label">
+                                <span>MobileNetV3Large Accuracy</span>
+                                <strong>96.39%</strong>
+                            </div>
+                            <div class="metric-track">
+                                <i data-width="96.39"></i>
+                            </div>
+                        </div>
+
+                        <div class="metric">
+                            <div class="metric-label">
+                                <span>ResNet50 Macro F1</span>
+                                <strong>95.84%</strong>
+                            </div>
+                            <div class="metric-track">
+                                <i data-width="95.84"></i>
+                            </div>
+                        </div>
+
+                        <div class="metric">
+                            <div class="metric-label">
+                                <span>ResNet50 Macro ROC-AUC</span>
+                                <strong>99.92%</strong>
+                            </div>
+                            <div class="metric-track">
+                                <i data-width="99.92"></i>
+                            </div>
+                        </div>
+
+                        <p class="small-text">
+                            Evaluated on 1,303 held-out images.
+                        </p>
+
+                    </div>
+
+                    <div class="segmentation">
+
+                        <span class="eyebrow">
+                            WEAKLY SUPERVISED SEGMENTATION
+                        </span>
+
+                        <div class="result-numbers">
+
+                            <div>
+                                <strong>70.05%</strong>
+                                <small>Dice score</small>
+                            </div>
+
+                            <div>
+                                <strong>56.67%</strong>
+                                <small>IoU score</small>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            The two-stage ResNet50-U-Net pipeline
+                            utilized 1,200 weak image-mask pairs
+                            generated using Grad-CAM.
+                        </p>
+
+                        <p class="small-text">
+                            Evaluated on 15 diseased test images.
+                            Further validation on larger annotated
+                            datasets is needed.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <h3 class="subheading reveal">
+                Future research interests
+            </h3>
+
+            <div class="interest-grid">
+
+                <article class="panel interest-card reveal">
+                    <span class="card-number">01</span>
+                    <h3>Computer Vision</h3>
+                    <p>Visual recognition and image understanding.</p>
+                </article>
+
+                <article class="panel interest-card reveal">
+                    <span class="card-number">02</span>
+                    <h3>Explainable AI</h3>
+                    <p>Interpretable deep learning systems.</p>
+                </article>
+
+                <article class="panel interest-card reveal">
+                    <span class="card-number">03</span>
+                    <h3>Medical Image Analysis</h3>
+                    <p>AI-assisted medical image interpretation.</p>
+                </article>
+
+                <article class="panel interest-card reveal">
+                    <span class="card-number">04</span>
+                    <h3>Efficient Deep Learning</h3>
+                    <p>Learning with limited data and resources.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section class="section container" id="projects">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">03 / SELECTED PROJECTS</span>
+                <h2>Ideas into <em>reality.</em></h2>
+                <p>Exploring ideas through practical development.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="panel project-card reveal">
+
+                    <div class="project-art terminal-art">
+
+                        <div class="terminal">
+
+                            <div class="window-bar">
+                                <i></i><i></i><i></i>
+                                <span>Python Terminal</span>
+                            </div>
+
+                            <div class="terminal-content">
+
+                                <p>$ python termdoge.py</p>
+
+                                <pre>  / \__
+ (    @\___
+ /         O
+/   (_____/
+/_____/</pre>
+
+                                <p>Game initialized<span class="blink">_</span></p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="eyebrow">PYTHON DEVELOPMENT</span>
+
+                        <h3>TermDoge</h3>
+
+                        <p>
+                            A terminal-based interactive game
+                            developed using Python and curses.
+                        </p>
+
+                        <div class="project-footer">
+
+                            <span>Python · Curses</span>
+
+                            <a href="https://github.com/Sabrina-Nitu?tab=repositories"
+                               target="_blank" rel="noopener"
+                               aria-label="Browse GitHub repositories">
+                                ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="panel project-card reveal">
+
+                    <div class="project-art web-art">
+
+                        <div class="browser-mockup">
+
+                            <div class="window-bar">
+                                <i></i><i></i><i></i>
+                            </div>
+
+                            <div class="browser-content">
+
+                                <small>ONLINE PET SHOP</small>
+
+                                <h3>Made for pets.</h3>
+
+                                <div class="mock-products">
+                                    <span>♡</span>
+                                    <span>✳</span>
+                                    <span>◇</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="eyebrow">WEB DEVELOPMENT</span>
+
+                        <h3>Online Pet Shop</h3>
+
+                        <p>
+                            A web-based pet shop developed using
+                            HTML, CSS and JavaScript.
+                        </p>
+
+                        <div class="project-footer">
+
+                            <span>HTML · CSS · JavaScript</span>
+
+                            <a href="https://github.com/Sabrina-Nitu?tab=repositories"
+                               target="_blank" rel="noopener"
+                               aria-label="Browse GitHub repositories">
+                                ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section class="section container" id="skills">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">04 / TECHNICAL TOOLKIT</span>
+                <h2>Tools for <em>innovation.</em></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="panel skill-card reveal">
+
+                    <span class="card-number">01 / CODE</span>
+
+                    <h3>Programming</h3>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card reveal">
+
+                    <span class="card-number">02 / INTELLIGENCE</span>
+
+                    <h3>AI & Machine Learning</h3>
+
+                    <div class="tags">
+                        <span>TensorFlow</span>
+                        <span>Keras</span>
+                        <span>Scikit-learn</span>
+                        <span>CNN</span>
+                        <span>Transfer Learning</span>
+                        <span>Fine-tuning</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card reveal">
+
+                    <span class="card-number">03 / VISION</span>
+
+                    <h3>Computer Vision</h3>
+
+                    <div class="tags">
+                        <span>OpenCV</span>
+                        <span>YOLO</span>
+                        <span>Grad-CAM</span>
+                        <span>Image Processing</span>
+                        <span>Segmentation</span>
+                        <span>Pseudo-labeling</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card reveal">
+
+                    <span class="card-number">04 / DATA</span>
+
+                    <h3>Data & Development</h3>
+
+                    <div class="tags">
+                        <span>NumPy</span>
+                        <span>Pandas</span>
+                        <span>Matplotlib</span>
+                        <span>GitHub</span>
+                        <span>Google Colab</span>
+                        <span>VS Code</span>
+                        <span>MySQL</span>
+                        <span>MongoDB</span>
+                        <span>Linux (Basic)</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section class="section container" id="experience">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">05 / LEADERSHIP & COMMUNITY</span>
+
+                <h2>Beyond the <em>code.</em></h2>
+
+                <p>
+                    Leadership, collaboration and professional growth.
+                </p>
+
+            </div>
+
+            <div class="two-column">
+
+                <div class="timeline">
+
+                    <article class="timeline-item reveal">
+                        <small>OCT 2026</small>
+                        <h3>Secretary</h3>
+                        <p>IEEE Communications Society</p>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <small>OCT 2024 — OCT 2026</small>
+                        <h3>Convener</h3>
+                        <p>IEEE IIUC Student Branch WIE Affinity Group</p>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <small>OCT 2024 — OCT 2025</small>
+                        <h3>Executive</h3>
+                        <p>IIUC Computer Club</p>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <small>2025</small>
+                        <h3>Volunteer</h3>
+                        <p>ICISET & RoverX</p>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <small>2024</small>
+                        <h3>Program Coordinator</h3>
+                        <p>IEEE ComSoc IIUC Student Branch Chapter</p>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <small>2023</small>
+                        <h3>Membership Coordinator</h3>
+                        <p>IEEE Student Community</p>
+                    </article>
+
+                </div>
+
+                <article class="panel awards reveal">
+
+                    <span class="eyebrow">RECOGNITION</span>
+
+                    <h3>Selected achievements</h3>
+
+                    <div class="award">
+                        <span>✦</span>
+                        <div>
+                            <strong>Duke of Edinburgh's Award</strong>
+                            <p>Bronze Award · 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="award">
+                        <span>✦</span>
+                        <div>
+                            <strong>Best Volunteer</strong>
+                            <p>RoverX · 2025</p>
+                        </div>
+                    </div>
+
+                    <div class="award">
+                        <span>✦</span>
+                        <div>
+                            <strong>Exceptional Contribution</strong>
+                            <p>IEEE ComSoc IIUC · 2024</p>
+                        </div>
+                    </div>
+
+                    <div class="award">
+                        <span>✦</span>
+                        <div>
+                            <strong>Champion</strong>
+                            <p>Meta Com Quiz</p>
+                        </div>
+                    </div>
+
+                    <div class="award">
+                        <span>✦</span>
+                        <div>
+                            <strong>Claude 101</strong>
+                            <p>Certification · July 2026</p>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- UX DESIGN -->
+
+        <section class="section container" id="design">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">06 / CREATIVE EXPLORATIONS</span>
+
+                <h2>Design beyond <em>engineering.</em></h2>
+
+                <p>
+                    A creative space for human-centered interfaces,
+                    visual design and digital experiences.
+                </p>
+
+            </div>
+
+            <div class="gallery-toolbar reveal">
+
+                <div class="filters">
+
+                    <button class="filter active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Work
+                    </button>
+
+                    <button class="filter"
+                            data-filter="uiux"
+                            aria-pressed="false">
+                        UI / UX
+                    </button>
+
+                    <button class="filter"
+                            data-filter="visual"
+                            aria-pressed="false">
+                        Visual
+                    </button>
+
+                    <button class="filter"
+                            data-filter="motion"
+                            aria-pressed="false">
+                        Motion
+                    </button>
+
+                </div>
+
+                <span id="galleryCount">07 PROJECTS</span>
+
+            </div>
+
+            <!-- COMPACT EDITORIAL DESIGN GALLERY -->
+
+            <div class="design-grid">
+
+                <article class="design-card reveal"
+                         data-category="uiux">
+
+                    <div class="design-cover calmi">
+                        <span class="cover-number">01 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">calmi<span>✳</span></span>
+                        <img data-src="images/calmi.jpg"
+                             alt="Calmi mental wellness design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Calmi</h3>
+                            <p>Mental wellness interface</p>
+                        </div>
+                        <span>UI/UX</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="uiux">
+
+                    <div class="design-cover kickhub">
+                        <span class="cover-number">02 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">KICK<br>HUB.</span>
+                        <img data-src="images/kickhub.jpg"
+                             alt="Kick Hub sneaker e-commerce design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Kick Hub</h3>
+                            <p>Sneaker e-commerce</p>
+                        </div>
+                        <span>UI/UX</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="uiux">
+
+                    <div class="design-cover travel">
+                        <span class="cover-number">03 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">Go Explore. ↗</span>
+                        <img data-src="images/travel.jpg"
+                             alt="Travel booking platform design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Travel Booking</h3>
+                            <p>Travel platform design</p>
+                        </div>
+                        <span>UI/UX</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="visual">
+
+                    <div class="design-cover chillsip">
+                        <span class="cover-number">04 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">ChillSip.</span>
+                        <img data-src="images/chillsip.jpg"
+                             alt="ChillSip visual design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>ChillSip</h3>
+                            <p>Creative visual concept</p>
+                        </div>
+                        <span>VISUAL</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="visual">
+
+                    <div class="design-cover fruits">
+                        <span class="cover-number">05 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">Fresh.<br>Fruit.</span>
+                        <img data-src="images/fruits.jpg"
+                             alt="Fresh Fruits Fresh Mood design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Fresh Fruits. Fresh Mood.</h3>
+                            <p>Product visual design</p>
+                        </div>
+                        <span>VISUAL</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="visual">
+
+                    <div class="design-cover desserts">
+                        <span class="cover-number">06 / CONCEPT</span>
+                        <div class="cover-decoration"></div>
+                        <span class="cover-title">Sweet<br>Moments.</span>
+                        <img data-src="images/desserts.jpg"
+                             alt="Frozen desserts visual design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Frozen Desserts</h3>
+                            <p>Creative product concept</p>
+                        </div>
+                        <span>VISUAL</span>
+                    </div>
+
+                </article>
+
+                <article class="design-card reveal"
+                         data-category="motion">
+
+                    <div class="design-cover motion">
+                        <span class="cover-number">07 / CONCEPT</span>
+                        <div class="motion-orb"></div>
+                        <span class="cover-title">In motion.</span>
+                        <img data-src="images/motion.jpg"
+                             alt="Figma motion design"
+                             hidden>
+                    </div>
+
+                    <div class="design-info">
+                        <div>
+                            <h3>Motion Design</h3>
+                            <p>Figma animation exploration</p>
+                        </div>
+                        <span>MOTION</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section class="section container" id="contact">
+
+            <div class="contact-panel reveal">
+
+                <span class="eyebrow">07 / GET IN TOUCH</span>
+
+                <div class="contact-decoration" aria-hidden="true">✳</div>
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to research collaboration
+                </div>
+
+                <h2>
+                    Let's create something<br>
+                    <em>meaningful.</em>
+                </h2>
+
+                <p>
+                    I am interested in graduate research opportunities,
+                    AI engineering and academic collaboration in
+                    computer vision and deep learning.
+                </p>
+
+                <a href="mailto:sabrinac223241@gmail.com"
+                   class="contact-email">
+                    sabrinac223241@gmail.com ↗
+                </a>
+
+                <div class="actions">
+
+                    <a href="mailto:sabrinac223241@gmail.com"
+                       class="btn primary">
+                        Send an Email ↗
+                    </a>
+
+                    <button class="btn secondary" id="copyEmail">
+                        Copy Email
+                    </button>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/Sabrina-Nitu"
+                       target="_blank" rel="noopener">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sabrina-afroz-nitu-9a3705335/"
+                       target="_blank" rel="noopener">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="container footer">
+
+        <a href="#home" class="logo">
+            Sabrina Afroz Nitu<span>.</span>
+        </a>
+
+        <p>
+            © <span id="year">2026</span> · Designed with curiosity.
+        </p>
+
+    </footer>
+
+    <!-- FLYING CAT SCROLL COMPANION -->
+
+    <div class="cat-track" aria-hidden="true">
+        <div id="catTrackFill"></div>
+    </div>
+
+    <button id="flyingCat"
+            class="flying-cat"
+            aria-label="Scroll back to top"
+            title="Fly back to top">
+
+        <svg viewBox="0 0 150 140" aria-hidden="true">
+
+            <defs>
+
+                <linearGradient id="fur"
+                                x1="0%" y1="0%"
+                                x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fff6e7"/>
+                    <stop offset="100%" stop-color="#e5c6a2"/>
+                </linearGradient>
+
+                <linearGradient id="wing"
+                                x1="0%" y1="0%"
+                                x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fff9ee"/>
+                    <stop offset="100%" stop-color="#d7b38a"/>
+                </linearGradient>
+
+            </defs>
+
+            <!-- SPARKLES -->
+
+            <g fill="#e9c69d">
+
+                <path class="spark spark-one"
+                      d="M12 20 L15 27 L22 30 L15 33
+                         L12 40 L9 33 L2 30 L9 27Z"/>
+
+                <path class="spark spark-two"
+                      d="M133 15 L136 21 L142 24 L136 27
+                         L133 33 L130 27 L124 24 L130 21Z"/>
+
+                <circle class="spark spark-three"
+                        cx="130" cy="110" r="3"/>
+
+                <circle class="spark spark-four"
+                        cx="15" cy="100" r="2"/>
+
+            </g>
+
+            <g class="cat-body">
+
+                <!-- WINGS -->
+
+                <g class="wing-left">
+
+                    <path d="M49 72
+                             C23 72 5 52 10 28
+                             C20 29 31 39 35 47
+                             C30 30 35 19 42 18
+                             C51 33 55 51 49 72Z"
+                          fill="url(#wing)"
+                          stroke="#b9936c"
+                          stroke-width="1.5"/>
+
+                    <path d="M17 40 Q29 56 45 62
+                             M30 37 Q36 51 47 55"
+                          stroke="#c5a27d"
+                          stroke-width="1.2"
+                          fill="none"/>
+
+                </g>
+
+                <g class="wing-right">
+
+                    <path d="M101 72
+                             C127 72 145 52 140 28
+                             C130 29 119 39 115 47
+                             C120 30 115 19 108 18
+                             C99 33 95 51 101 72Z"
+                          fill="url(#wing)"
+                          stroke="#b9936c"
+                          stroke-width="1.5"/>
+
+                    <path d="M133 40 Q121 56 105 62
+                             M120 37 Q114 51 103 55"
+                          stroke="#c5a27d"
+                          stroke-width="1.2"
+                          fill="none"/>
+
+                </g>
+
+                <!-- TAIL -->
+
+                <path class="cat-tail"
+                      d="M98 100 Q130 118 127 91 Q126 80 134 78"
+                      stroke="#c49c75"
+                      stroke-width="10"
+                      stroke-linecap="round"
+                      fill="none"/>
+
+                <!-- BODY -->
+
+                <ellipse cx="75" cy="99" rx="29" ry="26"
+                         fill="url(#fur)"
+                         stroke="#a98260"
+                         stroke-width="1.5"/>
+
+                <ellipse cx="75" cy="103" rx="18" ry="17"
+                         fill="#fff7e9"/>
+
+                <!-- HEAD -->
+
+                <path d="M37 51
+                         L35 18
+                         Q35 10 43 17
+                         L60 32
+                         Q75 27 90 32
+                         L107 17
+                         Q115 10 115 18
+                         L113 51
+                         C126 83 98 92 75 92
+                         C52 92 24 83 37 51Z"
+                      fill="url(#fur)"
+                      stroke="#a98260"
+                      stroke-width="1.7"/>
+
+                <!-- INNER EARS -->
+
+                <path d="M42 25 L44 43 L56 35Z"
+                      fill="#e1aaa7"/>
+
+                <path d="M108 25 L106 43 L94 35Z"
+                      fill="#e1aaa7"/>
+
+                <!-- STRIPES -->
+
+                <path d="M65 32 L68 42
+                         M75 30 L75 41
+                         M85 32 L82 42"
+                      stroke="#c19a76"
+                      stroke-width="3"
+                      stroke-linecap="round"/>
+
+                <!-- EYES -->
+
+                <g class="cat-eyes">
+
+                    <ellipse cx="56" cy="59" rx="6.5" ry="8.5"
+                             fill="#382c2b"/>
+
+                    <ellipse cx="94" cy="59" rx="6.5" ry="8.5"
+                             fill="#382c2b"/>
+
+                    <circle cx="54" cy="56" r="2.5" fill="#fff"/>
+
+                    <circle cx="92" cy="56" r="2.5" fill="#fff"/>
+
+                    <circle cx="58" cy="62" r="1" fill="#fff"/>
+
+                    <circle cx="96" cy="62" r="1" fill="#fff"/>
+
+                </g>
+
+                <!-- BLUSH -->
+
+                <ellipse cx="44" cy="72" rx="8" ry="4"
+                         fill="#e9a6a0" opacity=".75"/>
+
+                <ellipse cx="106" cy="72" rx="8" ry="4"
+                         fill="#e9a6a0" opacity=".75"/>
+
+                <!-- NOSE -->
+
+                <path d="M70 68 Q75 64 80 68 L75 72Z"
+                      fill="#b77777"/>
+
+                <!-- MOUTH -->
+
+                <path d="M75 72 Q70 79 65 74
+                         M75 72 Q80 79 85 74"
+                      stroke="#79574d"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      fill="none"/>
+
+                <!-- WHISKERS -->
+
+                <path d="M42 67 L25 63
+                         M42 73 L24 75
+                         M108 67 L125 63
+                         M108 73 L126 75"
+                      stroke="#9b795e"
+                      stroke-width="1.3"
+                      stroke-linecap="round"/>
+
+                <!-- PAWS -->
+
+                <g class="paw-left">
+
+                    <ellipse cx="54" cy="119" rx="12" ry="8"
+                             fill="#fff2de"
+                             stroke="#a98260"/>
+
+                    <path d="M50 118 L50 123
+                             M56 118 L56 123"
+                          stroke="#c19a76"
+                          stroke-linecap="round"/>
+
+                </g>
+
+                <g class="paw-right">
+
+                    <ellipse cx="96" cy="119" rx="12" ry="8"
+                             fill="#fff2de"
+                             stroke="#a98260"/>
+
+                    <path d="M92 118 L92 123
+                             M98 118 L98 123"
+                          stroke="#c19a76"
+                          stroke-linecap="round"/>
+
+                </g>
+
+                <!-- GOLDEN STAR -->
+
+                <path d="M75 91 L79 100 L89 101 L82 108
+                         L84 118 L75 113 L66 118 L68 108
+                         L61 101 L71 100Z"
+                      fill="#d6ae85"
+                      stroke="#b58d61"/>
+
+            </g>
+
+        </svg>
+
+        <span id="catPercent">0%</span>
+
+    </button>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
